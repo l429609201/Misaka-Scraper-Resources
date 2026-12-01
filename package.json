@@ -1,7 +1,7 @@
 {
   "version": "3.0.2",
-  "build_date": "2026-11-21T15:13:25Z",
-  "commit": "02b0821c1acd63061b8fb9afe69d27b65ac30398",
+  "build_date": "2026-12-01T16:31:32Z",
+  "commit": "a2e8dffe66e95881060d250a55850608a42ffb8f",
   "python_version": "3.12",
   "changelog": "## v3.0.2\n- 优化iqiyi源电影弹幕的获取逻辑\n- 新增ayifan源",
   "resources": {
@@ -13,7 +13,7 @@
         "linux-x86": "resources/linux-x86/aiyifan.so"
       },
       "hashes": {
-        "linux-x86": "3a84e5b1d0e8f93d1bfe84eb2cee01f08c042d5cfa88594a4136e8f9abfa4de2"
+        "linux-x86": "3bb6bedb87375b1d1f1adc566a90d4188fa4274c29c9aa2edbc6c4eef095f1a5"
       }
     },
     "bilibili": {
@@ -24,7 +24,7 @@
         "linux-x86": "resources/linux-x86/bilibili.so"
       },
       "hashes": {
-        "linux-x86": "168ebeb4f367bf09a71a6414a91db676bb5498c9fb9dc16e34478e4b386e9236"
+        "linux-x86": "70e627b465c3a398b0905ebe43229ef839dcef15d2c00636d687b4650cfaaaef"
       }
     },
     "dandanplay": {
@@ -35,18 +35,18 @@
         "linux-x86": "resources/linux-x86/dandanplay.so"
       },
       "hashes": {
-        "linux-x86": "c475614c3724aa92c5c64bd661b4f86137ef27edd38e729a8bf96ceddca178a2"
+        "linux-x86": "5a5e279f9d54865a0faab09234a04a2700d1f7aa789ab7acad3811221b67d19e"
       }
     },
     "ezdmw": {
       "type": "scraper",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "Ezdmw弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/ezdmw.so"
       },
       "hashes": {
-        "linux-x86": "d47c9e9d80886b58028e3fc3370b1a4f80620e68948b9bde4a98329bae8fef67"
+        "linux-x86": "f4ff8049169ea6da42653f5b2bb5f1779f59fe6744277a1297fb96097f121e64"
       }
     },
     "gamer": {
@@ -57,18 +57,18 @@
         "linux-x86": "resources/linux-x86/gamer.so"
       },
       "hashes": {
-        "linux-x86": "5569cf30cf0473a622b976ee70013b779d79402425dd9efdac9700b9ef6dac2f"
+        "linux-x86": "daba87a1ebef1bdcf0fdb1992fe08a4212636e1962514c00e362af42c71c39a4"
       }
     },
     "girigirilove": {
       "type": "scraper",
-      "version": "2.0.6",
+      "version": "2.0.7",
       "description": "Girigirilove弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/girigirilove.so"
       },
       "hashes": {
-        "linux-x86": "f5b7d6e16fb4e7a7e39ab5d5bbd9f059f4d5fe37e8b5df268a7e427af958e7fd"
+        "linux-x86": "ce783e7c61c262d9c2e68f5271d1b8f2e6a71e7c9a79204b541c262d68d8c47a"
       }
     },
     "hanjutv": {
@@ -79,18 +79,18 @@
         "linux-x86": "resources/linux-x86/hanjutv.so"
       },
       "hashes": {
-        "linux-x86": "99138b9cee8b04ae52f3dce5a4a53679a9e01507616f8b77cb39cf8558185069"
+        "linux-x86": "6c22f7207cedecfd9abe359ccff00a12e3ea21e2cc833668b4c4bddee3ff02a5"
       }
     },
     "hongguo": {
       "type": "scraper",
-      "version": "2.0.4",
+      "version": "2.0.5",
       "description": "Hongguo弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/hongguo.so"
       },
       "hashes": {
-        "linux-x86": "3668f2df283ab7666431d16a5786461494e412da22528f379bed0e3b3a5922c0"
+        "linux-x86": "e2d3627e7dd3c6b40a9076a9d3d0a54e1e8251e7e94cb1f4b5e3821bab81b876"
       }
     },
     "iqiyi": {
@@ -101,7 +101,7 @@
         "linux-x86": "resources/linux-x86/iqiyi.so"
       },
       "hashes": {
-        "linux-x86": "773af2aab9cb2c2fe9361a484959221b5e14b72724f1d29b67bdbd2e9b71cb14"
+        "linux-x86": "cd5cae18b76762c1003fc03cba960d34922116168da1b67fa12f6752c3c0f723"
       }
     },
     "le": {
@@ -112,7 +112,7 @@
         "linux-x86": "resources/linux-x86/le.so"
       },
       "hashes": {
-        "linux-x86": "cf7d8642ed84ea935533f57e81a54535b1397828fbc833bc28e8792e4ecb078d"
+        "linux-x86": "95c9e1ba01610f18bbe8b38591b4dd44a1eb3a8bd7f099c45fa825d437c01a2e"
       }
     },
     "mddcloud": {
@@ -123,7 +123,7 @@
         "linux-x86": "resources/linux-x86/mddcloud.so"
       },
       "hashes": {
-        "linux-x86": "bcf0a6b9e4954d0713f1b83f1f42de2edf88cd7df6c4cc145d7e0b7c66fc7851"
+        "linux-x86": "3e0a86b60dc0d6042c23938c69ff3ea1ef7bff8e0ed0ee64e18be81624a06f64"
       }
     },
     "mgtv": {
@@ -134,7 +134,7 @@
         "linux-x86": "resources/linux-x86/mgtv.so"
       },
       "hashes": {
-        "linux-x86": "ddee0e83288d4059cb859e299558d231609a109062fce6706580176ecdec3a69"
+        "linux-x86": "62783bff38aed133061b22c5ea346d7c32fe4f5325d21cc6e90624f463e1a25b"
       }
     },
     "migu": {
@@ -145,7 +145,7 @@
         "linux-x86": "resources/linux-x86/migu.so"
       },
       "hashes": {
-        "linux-x86": "a02c721164c33db6070d2a2140b3dc0e743b3e206040daa5841689409bbae051"
+        "linux-x86": "27a8522d2acb6456ff60ecf96229ca5fd88f4272e492509cb21aaae217dc8bb0"
       }
     },
     "renren": {
@@ -156,7 +156,7 @@
         "linux-x86": "resources/linux-x86/renren.so"
       },
       "hashes": {
-        "linux-x86": "68c54ebe5c150f0f99a6f2d20fe73b07b25674a5d0a82db61c281f0b1de59cc1"
+        "linux-x86": "1cec2b1c9ffa48ff05762b9be48b3fd5c29c07f0e22158ec6484e000e9867d5e"
       }
     },
     "sohu": {
@@ -167,7 +167,7 @@
         "linux-x86": "resources/linux-x86/sohu.so"
       },
       "hashes": {
-        "linux-x86": "82ab5186abac2b63576f89c39274335b63e1bc0e345a0d72235babeac62e6f26"
+        "linux-x86": "3445ba04d9e13971731df6982a88b7b5f767c0f57ce8339a2960cc6a1190f37a"
       }
     },
     "tencent": {
@@ -178,7 +178,7 @@
         "linux-x86": "resources/linux-x86/tencent.so"
       },
       "hashes": {
-        "linux-x86": "2323e778deada7a7b722681b89fab3f816f6850dbdedae678dd5492d81701be7"
+        "linux-x86": "fc78c385daad78f54792a248cffc1d3a0629c9ddfd7675c92aa077b0c8360dbb"
       }
     },
     "xigua": {
@@ -189,7 +189,7 @@
         "linux-x86": "resources/linux-x86/xigua.so"
       },
       "hashes": {
-        "linux-x86": "2dd0b1da18665038ce38c6dbb1decd397e8fe9e3c90f611ce6017410ec80b376"
+        "linux-x86": "b09fa5016feb153dd8f70b25ff3abebd73488ba727777953dda4ff3f468512ae"
       }
     },
     "youku": {
@@ -200,7 +200,7 @@
         "linux-x86": "resources/linux-x86/youku.so"
       },
       "hashes": {
-        "linux-x86": "9bae6e9d2a6bd2608717c65cd1f439ad1f1a1d93ee893912780eb584dd1a7c6f"
+        "linux-x86": "64c06e4e60acff0a61e290453ca4ae14ba392ea0800faf447742511161673b65"
       }
     }
   },
