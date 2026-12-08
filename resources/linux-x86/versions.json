@@ -4,7 +4,7 @@
   "version": "3.0.2",
   "scrapers": {
     "mgtv": "2.0.4",
-    "aiyifan": "2.0.1",
+    "aiyifan": "2.0.2",
     "girigirilove": "2.0.7",
     "iqiyi": "2.0.4",
     "hanjutv": "2.0.3",
@@ -24,23 +24,23 @@
   },
   "hashes": {
     "mgtv": "e1f90d16a741e77a8213eb1921b07b910a6c30a23930218017b71bf3a1c4092e",
-    "aiyifan": "645a85537ca6bf5859822d7dc9f8a5e080138e08c5c5c1a5871c210e350a7b8f",
+    "aiyifan": "2c43057cf18b8c268347fed1ad1fdb6afadf3673ac3f6c45ddff5560ae442e59",
     "girigirilove": "d7890e7436fee39db6eba1f2ee08a376bebfc75f07241312400c09b4ec63f184",
-    "iqiyi": "a5b254e38f019e1cf6ca94471f711c20fd443a1f9ee533e8a2f12b3927b8e37c",
-    "hanjutv": "4e11942d53786d0d54126712b397a0be03f70b0841f16b9ce1e716421c5c27dd",
+    "iqiyi": "39f0a2f2f12b176544b8948db429c2c201712de1976ec972855ec6c472bf8fcb",
+    "hanjutv": "eeb815e77d223e967f922de0f24e8f848402f88e7ab12534de4941eee3f3928d",
     "migu": "0ea97c406c063d9358049444d8f926d8c9158c11daca28d37e77e795441d39a3",
     "xigua": "b0c05e30db7594cc4f4f380b70147faf15793b0133f462fcaf8d399407bfd0e0",
-    "youku": "0521ecd19c94ad1080d946ef22594bc1e971058e9929dd4f0e5c6f61530b914e",
-    "dandanplay": "ee2e8b2e7f78f98851c50ecd44da15fb389dbfcc215f6eb2e56cd81a77cb6892",
+    "youku": "c43dce42e03a93e38e03712709a8caa5167676a0dcd6814fd267d0f9144e4f6d",
+    "dandanplay": "c5c4b89767b4597560242421fdd9f316d21bfcd985a96197105ff17304e8d6c8",
     "hongguo": "eb74337133cd8227ac38347fc45fbad73aca0f925c476653f55dd3a7e37e71cb",
     "ezdmw": "f50967d2b0a12ddb6f66d8bf82f1261a381c569b17e72b95b6056cd2751a6f03",
     "tencent": "c4ab01f8bc8d8062c80f794a00b5fdd3dacae3985378fcdbea3035d53e55b33f",
     "le": "1a6697fff7c5f4961bd98537d1668252b37d02d3b3d8f4492efb52ff733fa719",
     "gamer": "7f8dc5f295f3f6057a2a46a9cced8cbc0f0fe249e58356b0da4c764efd31a283",
-    "renren": "c8d6eed8bd744c2df0a7342dd2c75840fc15c3fba1b33c5c737b1540755e0c9a",
-    "bilibili": "aa4f8e5432959dfd9eb0f81f700d09f9a5f86cf439cc2b62c4885956529dd907",
-    "mddcloud": "61ce9951fdb38ce732fea4b82aca216887f360c8ce4b71fa91513ee69b170269",
-    "sohu": "dda8c0a313bfffc9756f0e0fe3e5946229b96a66026e6128a32d82217d38203c"
+    "renren": "61fddbc695193920f3b85e4abd0681e9961c65b88854704b239821f41265d33f",
+    "bilibili": "90d61565a284f55d208d192b7ef96ed91a6b36ce0fbe5d459f60031a68b8dcf0",
+    "mddcloud": "dff783125c5a224b09de292ac2155791910ee89b2d582ab4be5454337337368b",
+    "sohu": "6ceb62ad2347653ef6cd8b8f030013faab435ad1da46bf80f0da1f3f8ae07d99"
   },
   "min_fetchable_version": "2.9.4"
 }
