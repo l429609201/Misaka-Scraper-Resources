@@ -4,7 +4,7 @@
   "version": "3.0.2",
   "scrapers": {
     "mgtv": "2.0.4",
-    "aiyifan": "2.0.0",
+    "aiyifan": "2.0.1",
     "girigirilove": "2.0.7",
     "iqiyi": "2.0.4",
     "hanjutv": "2.0.3",
@@ -23,24 +23,24 @@
     "sohu": "2.0.3"
   },
   "hashes": {
-    "mgtv": "62783bff38aed133061b22c5ea346d7c32fe4f5325d21cc6e90624f463e1a25b",
-    "aiyifan": "3bb6bedb87375b1d1f1adc566a90d4188fa4274c29c9aa2edbc6c4eef095f1a5",
-    "girigirilove": "ce783e7c61c262d9c2e68f5271d1b8f2e6a71e7c9a79204b541c262d68d8c47a",
-    "iqiyi": "cd5cae18b76762c1003fc03cba960d34922116168da1b67fa12f6752c3c0f723",
-    "hanjutv": "6c22f7207cedecfd9abe359ccff00a12e3ea21e2cc833668b4c4bddee3ff02a5",
-    "migu": "27a8522d2acb6456ff60ecf96229ca5fd88f4272e492509cb21aaae217dc8bb0",
-    "xigua": "b09fa5016feb153dd8f70b25ff3abebd73488ba727777953dda4ff3f468512ae",
-    "youku": "64c06e4e60acff0a61e290453ca4ae14ba392ea0800faf447742511161673b65",
-    "dandanplay": "5a5e279f9d54865a0faab09234a04a2700d1f7aa789ab7acad3811221b67d19e",
-    "hongguo": "e2d3627e7dd3c6b40a9076a9d3d0a54e1e8251e7e94cb1f4b5e3821bab81b876",
-    "ezdmw": "f4ff8049169ea6da42653f5b2bb5f1779f59fe6744277a1297fb96097f121e64",
-    "tencent": "fc78c385daad78f54792a248cffc1d3a0629c9ddfd7675c92aa077b0c8360dbb",
-    "le": "95c9e1ba01610f18bbe8b38591b4dd44a1eb3a8bd7f099c45fa825d437c01a2e",
-    "gamer": "daba87a1ebef1bdcf0fdb1992fe08a4212636e1962514c00e362af42c71c39a4",
-    "renren": "1cec2b1c9ffa48ff05762b9be48b3fd5c29c07f0e22158ec6484e000e9867d5e",
-    "bilibili": "70e627b465c3a398b0905ebe43229ef839dcef15d2c00636d687b4650cfaaaef",
-    "mddcloud": "3e0a86b60dc0d6042c23938c69ff3ea1ef7bff8e0ed0ee64e18be81624a06f64",
-    "sohu": "3445ba04d9e13971731df6982a88b7b5f767c0f57ce8339a2960cc6a1190f37a"
+    "mgtv": "e1f90d16a741e77a8213eb1921b07b910a6c30a23930218017b71bf3a1c4092e",
+    "aiyifan": "7baa1287848d43bd17a6cb780e75da4e40df89d1ccbe534a0fce973ee46dea3a",
+    "girigirilove": "d7890e7436fee39db6eba1f2ee08a376bebfc75f07241312400c09b4ec63f184",
+    "iqiyi": "765ccfbf851151ef3838969110da9e8e7d4f08bd124617d324c10473f5559369",
+    "hanjutv": "5f382660f5ac2e303bd3558d529d391b0ae235b36c3caafd90436e9d1018acbb",
+    "migu": "0ea97c406c063d9358049444d8f926d8c9158c11daca28d37e77e795441d39a3",
+    "xigua": "b0c05e30db7594cc4f4f380b70147faf15793b0133f462fcaf8d399407bfd0e0",
+    "youku": "2eda395df1254b20ed6f5b3956faca8043999b4f79bfa3ababf10504939a54e3",
+    "dandanplay": "bf9e8008a7ed148d63101fbe6f7dde5d7ddf444d987754eabb56ce9c8ef4f87e",
+    "hongguo": "eb74337133cd8227ac38347fc45fbad73aca0f925c476653f55dd3a7e37e71cb",
+    "ezdmw": "f50967d2b0a12ddb6f66d8bf82f1261a381c569b17e72b95b6056cd2751a6f03",
+    "tencent": "c4ab01f8bc8d8062c80f794a00b5fdd3dacae3985378fcdbea3035d53e55b33f",
+    "le": "1a6697fff7c5f4961bd98537d1668252b37d02d3b3d8f4492efb52ff733fa719",
+    "gamer": "7f8dc5f295f3f6057a2a46a9cced8cbc0f0fe249e58356b0da4c764efd31a283",
+    "renren": "84a839e69f88e9c299676e31ccbad29a1844d2c2c8f849352f33af6a14d910e3",
+    "bilibili": "a4f69266c88ec84033ef622440da698a9c2bdf6d7f3e81321f579c8760023f2f",
+    "mddcloud": "84e2f19143fe61235ae836016c2f756e31cefa95668188295dda67ea9c59256a",
+    "sohu": "960313e69ec57aa7186c616ecbcf4fa30200aa7364048d9bff8b3cab6bc2d3b6"
   },
-  "min_fetchable_version": "2.9.0"
+  "min_fetchable_version": "2.9.4"
 }
