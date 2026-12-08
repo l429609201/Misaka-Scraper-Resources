@@ -1,7 +1,7 @@
 {
   "version": "3.0.2",
-  "build_date": "2026-12-08T15:06:40Z",
-  "commit": "d36d662e884b749c766e87152274b00f29057d1b",
+  "build_date": "2026-12-08T15:08:30Z",
+  "commit": "17a2f2b2ae9ea896cdb1d68c4551c9ddd21de233",
   "python_version": "3.12",
   "changelog": "## v3.0.2\n- 优化iqiyi源电影弹幕的获取逻辑\n- 新增ayifan源",
   "resources": {
@@ -24,7 +24,7 @@
         "linux-x86": "resources/linux-x86/bilibili.so"
       },
       "hashes": {
-        "linux-x86": "beb76df34bc11e0c7142ccc4c72b95f8cf43b0c77fcb09e7db8361b8fc11800a"
+        "linux-x86": "4c2054b1f555f94ea81ab4ef30eef3af121f1f73fd80ac96b22ec2ad6d177d67"
       }
     },
     "dandanplay": {
@@ -35,7 +35,7 @@
         "linux-x86": "resources/linux-x86/dandanplay.so"
       },
       "hashes": {
-        "linux-x86": "e2249cab70a5de70eda36f641af7b5f5ee0ac0b104f55bde1c1af58ed86f2ba9"
+        "linux-x86": "5ee3a59cb3549660aaf76c5422eefb5fe8ef67cc5d52925e5602ce3355a9072b"
       }
     },
     "ezdmw": {
@@ -79,7 +79,7 @@
         "linux-x86": "resources/linux-x86/hanjutv.so"
       },
       "hashes": {
-        "linux-x86": "5f0e25bea0e3dbe3b5c854d5582444fd879d15d27c7f9471fa662f61d4ce8801"
+        "linux-x86": "027a3804b481223c76cc89479ed84e53ac09c5b5aa299112511eed3f3cea43a3"
       }
     },
     "hongguo": {
@@ -101,7 +101,7 @@
         "linux-x86": "resources/linux-x86/iqiyi.so"
       },
       "hashes": {
-        "linux-x86": "3e2888397090bb8ee7a9a54939d20e4d4502f24837bfaf433ea49efa5a733370"
+        "linux-x86": "349fdb94c950861aa97b1ba6f9dce056df8ecc80d79fd59dba71a87d97ba7251"
       }
     },
     "le": {
@@ -123,7 +123,7 @@
         "linux-x86": "resources/linux-x86/mddcloud.so"
       },
       "hashes": {
-        "linux-x86": "14ee69e0116da385e63f9ceb25ce143b0d4724596ccc8d0ffd9cc95849dee3d8"
+        "linux-x86": "c4a1a0f82d95ea7cced55236566618fd0fd907caebfb38bfa6b5980cbb009f59"
       }
     },
     "mgtv": {
@@ -156,7 +156,7 @@
         "linux-x86": "resources/linux-x86/renren.so"
       },
       "hashes": {
-        "linux-x86": "9c6c6096063e8c21363845e473013d7025d84850a05042584cacad464f9ca538"
+        "linux-x86": "c4c2ccaec838fa119acf8b5a0cff04ff97868db7a895622e3b593498540c4a75"
       }
     },
     "sohu": {
@@ -167,7 +167,7 @@
         "linux-x86": "resources/linux-x86/sohu.so"
       },
       "hashes": {
-        "linux-x86": "7d600828ae0ba91fee92fa636a7302bb5b15960569de1cac871790581d39078c"
+        "linux-x86": "ec245a7c34e8b06c10446b71ea0352cd57fa4f46d508b6ade54f8b33178007e2"
       }
     },
     "tencent": {
@@ -200,7 +200,7 @@
         "linux-x86": "resources/linux-x86/youku.so"
       },
       "hashes": {
-        "linux-x86": "e2637eda2d03fdbecade4ae68f1e1422aa9f23b24e4e4c404937f7a5e49dc491"
+        "linux-x86": "6654924a186511a5ed99f0cbb9cdb977e092b4b29ef0d286a4505987e308734a"
       }
     }
   },
