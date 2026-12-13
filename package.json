@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "build_date": "2026-12-13T10:01:10Z",
-  "commit": "18ba109aaa3adc6cb32b6cd4658ff47051d13c10",
+  "version": "3.0.4",
+  "build_date": "2026-12-13T10:45:15Z",
+  "commit": "4fef191bd22e211c2e1963997e8896e0aec0fca7",
   "python_version": "3.12",
   "changelog": "",
   "resources": {
@@ -13,7 +13,7 @@
         "linux-x86": "resources/linux-x86/aiyifan.so"
       },
       "hashes": {
-        "linux-x86": "72d5cf2f4fbb3b421fb5dfc7d07a3704fef76d6d85501fe3905ab75ba40b8738"
+        "linux-x86": "573635779034cb7bccd3de58c8557e261b14081a32fae34bf600d1c31136a9dd"
       }
     },
     "bilibili": {
@@ -24,7 +24,7 @@
         "linux-x86": "resources/linux-x86/bilibili.so"
       },
       "hashes": {
-        "linux-x86": "2548934c0f2c5fcc15521a28c015b9a2ab5b84ae374309a07f3020a5f1da55fe"
+        "linux-x86": "8d9283bf665bcd92a8c392ee53641022508b0f2dd63e4d437b7f50139a95ddd9"
       }
     },
     "dandanplay": {
@@ -35,7 +35,7 @@
         "linux-x86": "resources/linux-x86/dandanplay.so"
       },
       "hashes": {
-        "linux-x86": "d1dd1807335b238044c63e54f0f9e116085ea1c2fc337f6c05c0e32cc98368c4"
+        "linux-x86": "e3719fba200235e1313080c7ce756b889a22e216cda49acf86e529265f49ff3d"
       }
     },
     "ezdmw": {
@@ -46,7 +46,7 @@
         "linux-x86": "resources/linux-x86/ezdmw.so"
       },
       "hashes": {
-        "linux-x86": "d90c472aadaf1e59e32c03605b5d34c43bb12732e737febc642e3d01213a04fa"
+        "linux-x86": "ca91b7df51b5345462cc1c018721589ec0782a000a975be59182c8373963f6e7"
       }
     },
     "gamer": {
@@ -57,7 +57,7 @@
         "linux-x86": "resources/linux-x86/gamer.so"
       },
       "hashes": {
-        "linux-x86": "39c4761a171c0321f407f251c0cfc952b787c0bf127833644ae3ecea280e44c0"
+        "linux-x86": "d1ca50871be8ba8b6304be4a9a9b93d772c20b0a79f7d2176e96e0417961416d"
       }
     },
     "girigirilove": {
@@ -68,7 +68,7 @@
         "linux-x86": "resources/linux-x86/girigirilove.so"
       },
       "hashes": {
-        "linux-x86": "3114b24bef34c5f2ed1f066ef335939bdf30d70bb6c6493eeeb659a5b634066c"
+        "linux-x86": "9ba9e2df084d27648bc3f092ef0ba6ceccfd6f349157345ebc7b13da35ae4892"
       }
     },
     "hanjutv": {
@@ -79,7 +79,7 @@
         "linux-x86": "resources/linux-x86/hanjutv.so"
       },
       "hashes": {
-        "linux-x86": "3b99ac162fa9337df5341171d384bb0f5a24f6e81915b577062bb5bf544bda61"
+        "linux-x86": "f744471312ed613e318bca9742e3cbc3fef06067b9bd058f4a65e0ca30326a9f"
       }
     },
     "hongguo": {
@@ -90,7 +90,7 @@
         "linux-x86": "resources/linux-x86/hongguo.so"
       },
       "hashes": {
-        "linux-x86": "9b7b4948cbb5ebf17b8ea2aa22a65c30f1116f516a4b64bf2966db194b7e3896"
+        "linux-x86": "db046b851884777c4dce11dd9164a2508b56beffcd009457bd5b8dedde368aeb"
       }
     },
     "iqiyi": {
@@ -101,7 +101,7 @@
         "linux-x86": "resources/linux-x86/iqiyi.so"
       },
       "hashes": {
-        "linux-x86": "fd76b5a74ee236c85b5292f9857b822cc3bacfabfb855d0b165838b293a364c9"
+        "linux-x86": "6ecebe36e396e6464e2439b104c700befc17ef08d404d5a1a5146887b59a161a"
       }
     },
     "le": {
@@ -112,7 +112,7 @@
         "linux-x86": "resources/linux-x86/le.so"
       },
       "hashes": {
-        "linux-x86": "cc57c9a9ffe0c4cdeadca119e39252b5e01c62bcb529578b4692aa6c200b7fc3"
+        "linux-x86": "8b03524326a1bf2332aba18c6fa9f701e747a1145ba9718c2f1d9e65ca122414"
       }
     },
     "mddcloud": {
@@ -123,7 +123,7 @@
         "linux-x86": "resources/linux-x86/mddcloud.so"
       },
       "hashes": {
-        "linux-x86": "8c614392bf9f5f38f6d1c362bf248345b83952c4620ed53db4d075c5064e70ea"
+        "linux-x86": "c686899cd63e3598d62c91129604faad2766d352bdf31416979b5df996bf1330"
       }
     },
     "mgtv": {
@@ -134,7 +134,7 @@
         "linux-x86": "resources/linux-x86/mgtv.so"
       },
       "hashes": {
-        "linux-x86": "8142f190346163a5d17e9ea0320e597329c6c1a9d91cbad1d936375e5f55c233"
+        "linux-x86": "e9c51102ec1de8a7bacfa2653dacab6f0505cdf62ee950afc56d1fb38eca2604"
       }
     },
     "migu": {
@@ -145,7 +145,7 @@
         "linux-x86": "resources/linux-x86/migu.so"
       },
       "hashes": {
-        "linux-x86": "37f262fe564a4f4fb74916f89f29d7765bf684ffbe47f81d45c60261d50c4676"
+        "linux-x86": "80b9429e7ee9c25560e2645318e368c0c3020b1ade9bb919a44071e7b268b699"
       }
     },
     "renren": {
@@ -156,7 +156,7 @@
         "linux-x86": "resources/linux-x86/renren.so"
       },
       "hashes": {
-        "linux-x86": "8d03b41ffe634763031b6a4deb8af1ea6764e3728ac43bf0bad55922803d899b"
+        "linux-x86": "29be18bee669c0075044acd4f17abcbd7c2e059128badc5a09da71c79d6c0dee"
       }
     },
     "sohu": {
@@ -167,7 +167,7 @@
         "linux-x86": "resources/linux-x86/sohu.so"
       },
       "hashes": {
-        "linux-x86": "44efe8e447ea4b7ef8398b6d30ed32f8791f12325830de9570d7e7c6fbe930d1"
+        "linux-x86": "cdc4217fec324b8ca6dd3e8bd245262d9ea42c707185726f96e0de11aed31b62"
       }
     },
     "tencent": {
@@ -178,7 +178,7 @@
         "linux-x86": "resources/linux-x86/tencent.so"
       },
       "hashes": {
-        "linux-x86": "84b4858247d128a73e392c4dc9e656f07b4950b0e0fc4e53577d6d368a517913"
+        "linux-x86": "2e54fadbf15dd0d2012da996f1d4c9553705f0dfced2fb1b30a27cec7e12ee78"
       }
     },
     "xigua": {
@@ -189,7 +189,7 @@
         "linux-x86": "resources/linux-x86/xigua.so"
       },
       "hashes": {
-        "linux-x86": "f4af7ed8ecabb05bb0ab84d059521c333b356c79b8e01da7d487dd22385fc142"
+        "linux-x86": "f1bf0660a2e46282bb926f522cfb73504d7edd55f53d3d7940ee95dbde17006f"
       }
     },
     "youku": {
@@ -200,7 +200,7 @@
         "linux-x86": "resources/linux-x86/youku.so"
       },
       "hashes": {
-        "linux-x86": "2e810a3083551cecd7c4b4def49ac6a205e515277751532d392093779b9ca049"
+        "linux-x86": "fee5a00f76e2faaae402f95782ca1ee5f0015bec7cce562747ab144b3953617c"
       }
     }
   },
