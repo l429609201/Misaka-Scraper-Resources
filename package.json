@@ -1,9 +1,9 @@
 {
-  "version": "3.0.2",
-  "build_date": "2026-12-11T11:58:55Z",
-  "commit": "cbb1d567d0b44c9a14bbc1904ca2f324868bfd68",
+  "version": "3.0.3",
+  "build_date": "2026-12-13T06:00:09Z",
+  "commit": "012cf93950bcbea95646d402b1f31ff6014e81ae",
   "python_version": "3.12",
-  "changelog": "## v3.0.2\n- 优化iqiyi源电影弹幕的获取逻辑\n- 新增ayifan源",
+  "changelog": "",
   "resources": {
     "aiyifan": {
       "type": "scraper",
@@ -15,9 +15,9 @@
         "windows-amd64": "resources/windows-amd64/aiyifan.pyd"
       },
       "hashes": {
-        "linux-x86": "e256bf561a02ad41c79ead4a44f2ca78643b96fa0b1564760765a3896e2a5f97",
-        "linux-arm": "42d2dae0468ff43bb31dbc4be4abff01f479e53bb4eb1e42d61dd91e68ef2fdf",
-        "windows-amd64": "ddd4ee6bce055e710c016870a2a76f721f4ebb1cc09b64da99fdf8027e0a1411"
+        "linux-x86": "72d5cf2f4fbb3b421fb5dfc7d07a3704fef76d6d85501fe3905ab75ba40b8738",
+        "linux-arm": "6ccd5ae2c3b684e5f47c10eedf81b7468e36a031329910c039ccadc0cb1805aa",
+        "windows-amd64": "ac915e4f12a63b2e8afcd8a5408579008f3c79c57cf4097062b5d9519b3efca3"
       }
     },
     "bilibili": {
@@ -30,14 +30,14 @@
         "windows-amd64": "resources/windows-amd64/bilibili.pyd"
       },
       "hashes": {
-        "linux-x86": "915de734ebfcd6256319af90d79d0e2f6a73f14fead9399870ff591a8a624402",
-        "linux-arm": "ce112cacb1d3f65ef574f8cd67981d09568a909f287dcd7e0252609650b06213",
-        "windows-amd64": "18aaaab3a2e8460a026949b5dfb656ab02e84a24bead7d56ba7db8edecbce581"
+        "linux-x86": "56112be905d14b75f38d2a6e43b182d95c10a9d787793c8136857b14f508791e",
+        "linux-arm": "21ac9daf967944b7eede8792cc40cdd6a30c947a668d48ca5826c320889741e2",
+        "windows-amd64": "83b781b5b9b396c90c7e6a493ae3d42dab6a36820d8ffb2e155f9dc4e4ca6293"
       }
     },
     "dandanplay": {
       "type": "scraper",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "Dandanplay弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/dandanplay.so",
@@ -45,9 +45,9 @@
         "windows-amd64": "resources/windows-amd64/dandanplay.pyd"
       },
       "hashes": {
-        "linux-x86": "41f7e2c98acd868a59cc6f134ab7e14476c9f600fa6b4ada2bca064719d3bfed",
-        "linux-arm": "2e503c4b9d01a35d3e4d89c2d04cf70de953b561ecc18ca1e8d37131867ae4a7",
-        "windows-amd64": "47537b6b83f3c1cb299edefc0fb8030194f98ca9fc35e1ed6a29be717627a1f3"
+        "linux-x86": "55b3ef2830a5871052c1a2aacffa5af551f7f7ce6cc660faeb0a8848485a3c46",
+        "linux-arm": "ec767957de95d531d9c27e64fe00ef2fb20cb23b4722f4afbda015b4923db0bf",
+        "windows-amd64": "3742ff843764959ffc806e19ff768fc5a0946871ede32edf2257346f810b995e"
       }
     },
     "ezdmw": {
@@ -60,9 +60,9 @@
         "windows-amd64": "resources/windows-amd64/ezdmw.pyd"
       },
       "hashes": {
-        "linux-x86": "f50967d2b0a12ddb6f66d8bf82f1261a381c569b17e72b95b6056cd2751a6f03",
-        "linux-arm": "b61e5204d5c26d21d66ab63c29c537a20696ceb12cd5121d20ae2d34cae9cd45",
-        "windows-amd64": "c9d2883101470084328ec19f3246e5182f189272e1124595c0c9e83c594e5172"
+        "linux-x86": "d90c472aadaf1e59e32c03605b5d34c43bb12732e737febc642e3d01213a04fa",
+        "linux-arm": "2727260523d1e8c2b141bf15c39a8077d0e182b05ffec7f7ef9cfabaa34f0c8e",
+        "windows-amd64": "7cca9635cfa9b33f46a9df8e12edb75b9f8757007fc6ad4c0fd2c1d7914fd828"
       }
     },
     "gamer": {
@@ -75,9 +75,9 @@
         "windows-amd64": "resources/windows-amd64/gamer.pyd"
       },
       "hashes": {
-        "linux-x86": "7f8dc5f295f3f6057a2a46a9cced8cbc0f0fe249e58356b0da4c764efd31a283",
-        "linux-arm": "a32a6cc97c409d88089630a6072c318635b4fd49ffc954b37a7a08162f08f3b9",
-        "windows-amd64": "52f8c6f72fb130e1a6dc85c8634fa455e9261c513f0e5c16a8ee3dab22af9c34"
+        "linux-x86": "39c4761a171c0321f407f251c0cfc952b787c0bf127833644ae3ecea280e44c0",
+        "linux-arm": "a73042d90729fb475ec5cf51eb4398f88ea98ce7dad5ebd5e8bdee674bca6203",
+        "windows-amd64": "3b566d90e6328efb6d1bbe55ff62261256f211498bf57bfcbad078aa0550de09"
       }
     },
     "girigirilove": {
@@ -90,9 +90,9 @@
         "windows-amd64": "resources/windows-amd64/girigirilove.pyd"
       },
       "hashes": {
-        "linux-x86": "d7890e7436fee39db6eba1f2ee08a376bebfc75f07241312400c09b4ec63f184",
-        "linux-arm": "742ebf2d81a9422459ee494d536ecc7fe198b77824c0423b4bf0f30c5bfcdde3",
-        "windows-amd64": "0c520613f954927bb38a8a09cb5b3d494110b3549227b6dd079cb8b2940aab7b"
+        "linux-x86": "3114b24bef34c5f2ed1f066ef335939bdf30d70bb6c6493eeeb659a5b634066c",
+        "linux-arm": "9df66862f574708d8a63d88cd839f225146f6a0e1586c9c6bbecc5bdf4399816",
+        "windows-amd64": "9ca5c33f872cbd464a10ffcaa0f418401e63f63db66bf218c9df6040a95ff25e"
       }
     },
     "hanjutv": {
@@ -105,9 +105,9 @@
         "windows-amd64": "resources/windows-amd64/hanjutv.pyd"
       },
       "hashes": {
-        "linux-x86": "9f5cfde36d3e61d76aff40648efaa406df31c3d7d3271c01c35f8981d8775125",
-        "linux-arm": "d1487f1ae862765fb671555e0091995d7127b18379b4c518aa94c3cd84d98d50",
-        "windows-amd64": "7fd3ef6027ebe1ac9ffd31266c3a2cd9ea3fe4c9c7bedc2fdc4b1dcb09727094"
+        "linux-x86": "f8a89b8782dd68d1f110facc44cb0613c61bb42e5ca620f075d9ef0a65872f1c",
+        "linux-arm": "6939ae4f5b59145f3fbc00ca3721646d2c7b539fb511a92aa84d7c173b47a5d2",
+        "windows-amd64": "7c10be724801955496c6a00286c8c1c1b2b278a0454742693a285484a7660b82"
       }
     },
     "hongguo": {
@@ -120,9 +120,9 @@
         "windows-amd64": "resources/windows-amd64/hongguo.pyd"
       },
       "hashes": {
-        "linux-x86": "eb74337133cd8227ac38347fc45fbad73aca0f925c476653f55dd3a7e37e71cb",
-        "linux-arm": "3571d31274b3db2f6f058342a656c60fda2650a79718098894bf0532f9f813d1",
-        "windows-amd64": "7c020dd8484b8a766c2604df51ebf01daba733fdee3e5fe40a29c6570b3a2727"
+        "linux-x86": "9b7b4948cbb5ebf17b8ea2aa22a65c30f1116f516a4b64bf2966db194b7e3896",
+        "linux-arm": "c7ff04631c2e23a02b6ea0303d1470a75e5200a92fcae516dfff4aa6a638ff51",
+        "windows-amd64": "02c26e04ed860bb5792254ee0c5392b17178a66801a61f70fc88a90c8eb5261d"
       }
     },
     "iqiyi": {
@@ -135,9 +135,9 @@
         "windows-amd64": "resources/windows-amd64/iqiyi.pyd"
       },
       "hashes": {
-        "linux-x86": "1c4c660ed52dd7b2d8de73d27a3590a86b4d72dc864f9ca79051c7f976cc0c2b",
-        "linux-arm": "14efc7ef61dcd9331ca7a30c137d712a7aea6b5ab280cc8a4091f3a48190dcb6",
-        "windows-amd64": "975544824c152f6d1230b804f119d41e42dd9e2b3e0d1dcc154e2e9f10abe0b7"
+        "linux-x86": "8cec724c52bf959c8ba753f33d42bf6379d30b71afc38e8b75f5ce1440a67b53",
+        "linux-arm": "55ddc29a5b4452a8bd111aee3042111c40066fc1dcd73246ab56842c7ac97bc8",
+        "windows-amd64": "8347f5fcb6a714eb8694cdbe11a688d3ae119f0af18152909b336b8391b30e65"
       }
     },
     "le": {
@@ -150,9 +150,9 @@
         "windows-amd64": "resources/windows-amd64/le.pyd"
       },
       "hashes": {
-        "linux-x86": "1a6697fff7c5f4961bd98537d1668252b37d02d3b3d8f4492efb52ff733fa719",
-        "linux-arm": "fb3c9f8bb4e0053bd73839d5a5ae249e828bbfb3c346eef8ba5f73892c3ddb42",
-        "windows-amd64": "51332eeef393d8a9187efa99ac993503b83a2637a5b94db1e07176fab9f2ef6b"
+        "linux-x86": "cc57c9a9ffe0c4cdeadca119e39252b5e01c62bcb529578b4692aa6c200b7fc3",
+        "linux-arm": "e07fd8651e7299eaaa4601be9967fca3bba5ae3f4d15570a1352af0bc981e019",
+        "windows-amd64": "a7b156f8578e84867bae1289de75e7151d593c8f149051977eba4ad7abcda0f3"
       }
     },
     "mddcloud": {
@@ -165,9 +165,9 @@
         "windows-amd64": "resources/windows-amd64/mddcloud.pyd"
       },
       "hashes": {
-        "linux-x86": "5700847e614def9b6564b368a8cf9f93dee53f901a6cbbea380882244af71651",
-        "linux-arm": "879fd34bd13387ff791ca0ecb6eed57ca3297bd4912b80ce9ad6e5d16a945939",
-        "windows-amd64": "1095e2247c3350210bd786013a2ffbd517dbd1b7733e1c9cd84c2292e33be25f"
+        "linux-x86": "2cb218a0c65ce791a0044d821dfcafd77cf0d10f0b1f5b93987fdf533c973d9d",
+        "linux-arm": "d55b06f894dc5710b6a0bba1de090c59b70d535dc56ecf5c5efd641297df3873",
+        "windows-amd64": "c2c6aa3e9edbe45a0d215272d2d5318814c8c5f020d0b6d9a1ab6ab574ad1fbe"
       }
     },
     "mgtv": {
@@ -180,9 +180,9 @@
         "windows-amd64": "resources/windows-amd64/mgtv.pyd"
       },
       "hashes": {
-        "linux-x86": "e1f90d16a741e77a8213eb1921b07b910a6c30a23930218017b71bf3a1c4092e",
-        "linux-arm": "2f5414d38496e8be7c4759d812ebc8b84a56cf896a6973a30f427b98076711bc",
-        "windows-amd64": "72a610a1be2ec7db65df481b7d8bbd8988922e3c0fba16f1cee1297ee8591687"
+        "linux-x86": "8142f190346163a5d17e9ea0320e597329c6c1a9d91cbad1d936375e5f55c233",
+        "linux-arm": "80f57557fdee5038c1e45fe3401dff3c16733402779fc3995442f528b69367c4",
+        "windows-amd64": "d751c0a4627184fa437a1060b3d253412451d30819ba6c7808a3a8a5fa996c8e"
       }
     },
     "migu": {
@@ -195,9 +195,9 @@
         "windows-amd64": "resources/windows-amd64/migu.pyd"
       },
       "hashes": {
-        "linux-x86": "0ea97c406c063d9358049444d8f926d8c9158c11daca28d37e77e795441d39a3",
-        "linux-arm": "cefa96587908a6c6b549a5a637ebac0048389fb61d6abff948bdea8d2f9f3fa3",
-        "windows-amd64": "8152879af4496e2709f176eae508f88e38235e642c703a7cb8b577ffc4f87ca4"
+        "linux-x86": "37f262fe564a4f4fb74916f89f29d7765bf684ffbe47f81d45c60261d50c4676",
+        "linux-arm": "87c9026258ca61d879fa5b3ba033ac82fb191a6c0dd65be62323e88ce2e145b4",
+        "windows-amd64": "83065de34645671643612563ff45a3b3aaf77fb34471cad7d6a012990b232b1c"
       }
     },
     "renren": {
@@ -210,9 +210,9 @@
         "windows-amd64": "resources/windows-amd64/renren.pyd"
       },
       "hashes": {
-        "linux-x86": "786df1b88d3653bc56e26ec23afea5824ee14acd0ad2c408c1dd1fe30b110e4b",
-        "linux-arm": "ed524b1a36ffeb6487119e85d1a21a910468b1852bf71b842ed8c4b8568203e6",
-        "windows-amd64": "c967588cce64e7f47c677eddddbea096a4c7e091be3884a6566e2f263d50fac1"
+        "linux-x86": "711859586f8a854de4221645f7d8de2eeda01734f2f1876a2eaafa2668b46848",
+        "linux-arm": "960e6994a27d665a74bdb06ac6558a5126ea28b9ac925b07ca3761eeb5fdeddf",
+        "windows-amd64": "1c0dfe046288e2abf332f1b68bcbbb62661bb8c7787af40bdaae4961c9afae49"
       }
     },
     "sohu": {
@@ -225,9 +225,9 @@
         "windows-amd64": "resources/windows-amd64/sohu.pyd"
       },
       "hashes": {
-        "linux-x86": "b5bdd915e00f456e9ed10ba42cfde356d516ca92f8a1c0e35d6d882a89713586",
-        "linux-arm": "531a2bc4aaddadd8837b630d6607674e34b8f5740639da7048f8218f8d5de3fa",
-        "windows-amd64": "f29c8cce4bb350a246af199cbb4abb611bf3c6d8e7a0f566cb56e4d25ad6025d"
+        "linux-x86": "5c3cca2e3d34fb064296bf6e2a04baf44c6f820ed532cbe2e41c0e6157a7a248",
+        "linux-arm": "16991b92b1c09b5d9a906976039112edb32ca5b95037b1f9000c83e21e8af9cf",
+        "windows-amd64": "79245aa4831b30069f5037b41950becc3ed375090c0f3af859fc8559c8e5dead"
       }
     },
     "tencent": {
@@ -240,9 +240,9 @@
         "windows-amd64": "resources/windows-amd64/tencent.pyd"
       },
       "hashes": {
-        "linux-x86": "c4ab01f8bc8d8062c80f794a00b5fdd3dacae3985378fcdbea3035d53e55b33f",
-        "linux-arm": "ebdd8b6577ce449e2687a74f30dac008169e237caaf338b42a3702fa56064ace",
-        "windows-amd64": "a1fdf9d99e037039f0b5f20ad71a109ebdcb69028f0849ddf2c6d2480d6e673d"
+        "linux-x86": "84b4858247d128a73e392c4dc9e656f07b4950b0e0fc4e53577d6d368a517913",
+        "linux-arm": "a49a2a86aa478f92094c9c21b4cf79deffa3bf8d2e9f9c960085b09f68f63392",
+        "windows-amd64": "bd9c171e780095e98463c277032bab4f209208153af53bd639bc396bf9d6b5b2"
       }
     },
     "xigua": {
@@ -255,9 +255,9 @@
         "windows-amd64": "resources/windows-amd64/xigua.pyd"
       },
       "hashes": {
-        "linux-x86": "b0c05e30db7594cc4f4f380b70147faf15793b0133f462fcaf8d399407bfd0e0",
-        "linux-arm": "0fbd1e773d7c7ed856dcbf05f508ce3e5b244eeb4e4165c89dfa84c307d71c7f",
-        "windows-amd64": "a03d04a6ad7ccb89328736435ed6f7226030cbe048996515baa3c03f625e33ac"
+        "linux-x86": "f4af7ed8ecabb05bb0ab84d059521c333b356c79b8e01da7d487dd22385fc142",
+        "linux-arm": "b4f84d13da262006a900e26567e3a94f195a100cd0b2ee7b90438af2a7319faf",
+        "windows-amd64": "8f43d732ede53e1b21d8158c2100b66a3168be2655946eb99568758daa317bd3"
       }
     },
     "youku": {
@@ -270,9 +270,9 @@
         "windows-amd64": "resources/windows-amd64/youku.pyd"
       },
       "hashes": {
-        "linux-x86": "dfd12edd7b95b5f8d8d008e01db636e8dca872aa850ea67a543c751227d05d27",
-        "linux-arm": "776d1dcc4a3b1ce6b8bfdde81490317dce3a6498ec9a8a5ff57794059ced07cd",
-        "windows-amd64": "87c8446137cc849d0ed75ae34da68a6b557c5024b39f6cec82ea353afb4bf1f8"
+        "linux-x86": "914b3592a225da1b97a14c9da109c5b7c4520154cd66a382bf39da55be6d282f",
+        "linux-arm": "aaf67d64bbf464034fa21b446964168daf074d16d96516dc4b98d018491409f2",
+        "windows-amd64": "ee6e42b2356c76a65f98d7dd21a99892416bfea9bcf2753660276aebfb13eb7f"
       }
     }
   },
