@@ -1,206 +1,206 @@
 {
   "version": "3.0.4",
-  "build_date": "2026-12-27T09:31:54Z",
-  "commit": "a8715346c354df9aac593d77e9ab26ad358af051",
+  "build_date": "2026-12-28T01:47:49Z",
+  "commit": "a427782695ef328186dcbebd17b52ff56994f2ea",
   "python_version": "3.12",
   "changelog": "## v3.0.4\n- 调整dandanplay源由aiohttp改为httpx修正主代理传参不生效的问题\n- 新增修复tencent源对于综艺类提取错误的问题",
   "resources": {
     "aiyifan": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Aiyifan弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/aiyifan.so"
       },
       "hashes": {
-        "linux-x86": "f3b62c00e04c77fc7b6d4df45955c7818a2d0a70e41f90fe6c45a2bc0d8c8989"
+        "linux-x86": "232063b0b3886e6b5dc1967b6fc2850af39cbbda575f1c67b395080900cf23dd"
       }
     },
     "bilibili": {
       "type": "scraper",
-      "version": "2.1.1",
+      "version": "2.1.3",
       "description": "Bilibili弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/bilibili.so"
       },
       "hashes": {
-        "linux-x86": "7aaa2175cda3a8a680bc673676a9a0eba004d4096277f7a0956d2a895af74fef"
+        "linux-x86": "e3b5c35b1437746775449da51e528581a8b7e3d1d1c3b8f9ef1841e943da6ed6"
       }
     },
     "dandanplay": {
       "type": "scraper",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "description": "Dandanplay弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/dandanplay.so"
       },
       "hashes": {
-        "linux-x86": "1111263ce096c15ba3a2f86c138b00f75dbf0d86d2738f85d75f5d72d4901676"
+        "linux-x86": "fa33262806097ae1eb902a6ded7dd361e12d561fc5a59139391051abbf42e7e4"
       }
     },
     "ezdmw": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Ezdmw弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/ezdmw.so"
       },
       "hashes": {
-        "linux-x86": "96c013d2ecf1426410633d482f081f7829fea48c150c75b00eca1ecebb6ee767"
+        "linux-x86": "bfbace334ad743aefa208b0f9d7f04249c3676992148441882f7969665ebb382"
       }
     },
     "gamer": {
       "type": "scraper",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "description": "Gamer弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/gamer.so"
       },
       "hashes": {
-        "linux-x86": "eaf48ef4f3602c2ea9cb8b3dee3ef7ed1f0ed81280baeb2d1c327f986e82d4ca"
+        "linux-x86": "a68d4892392e2ae699bacb2aee024c27a79312652223fe0683ba18153a23b57c"
       }
     },
     "girigirilove": {
       "type": "scraper",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Girigirilove弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/girigirilove.so"
       },
       "hashes": {
-        "linux-x86": "5cc2c2c4318351aed9c2eb5683e7e28fc57909f3f8f2698eac48d5159995a603"
+        "linux-x86": "0559a67f5190aaec56ed1a45da10779280e6b92c4469165ec7f81f079986a902"
       }
     },
     "hanjutv": {
       "type": "scraper",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Hanjutv弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/hanjutv.so"
       },
       "hashes": {
-        "linux-x86": "12928427f02e545ea81e747e02a5cc56e880eb6bac6f4accbebd3478b2f370e3"
+        "linux-x86": "0913a61037edd98aca2a101d821cb345490cd041d4a4f13c083b744409e939c5"
       }
     },
     "hongguo": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Hongguo弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/hongguo.so"
       },
       "hashes": {
-        "linux-x86": "b9dab37eb81daad98c16d105e1d467fd6a27f2cf0f7300f2abc1c15d4a7a10d1"
+        "linux-x86": "3b596843063f115d9255868f55079d654eacd1325b94f6042e4ac1286f01d97b"
       }
     },
     "iqiyi": {
       "type": "scraper",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "description": "Iqiyi弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/iqiyi.so"
       },
       "hashes": {
-        "linux-x86": "93c078b26784d41657963e7ecc3799f8557db04deae188da3c99d32b8d486759"
+        "linux-x86": "bb1ace3dfa24b296c325a1bf32ac76fa13c99f9fc93eabc4f2efd170cc584934"
       }
     },
     "le": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Le弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/le.so"
       },
       "hashes": {
-        "linux-x86": "36e88bb747bca5319f172961df28a6df8c6c54fb5b3ca263a004a9d7f12fdfca"
+        "linux-x86": "46486515de96563ed25b4f2a534be93df5afd130e7fb0f73fe9ff8764c1bd006"
       }
     },
     "mddcloud": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Mddcloud弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/mddcloud.so"
       },
       "hashes": {
-        "linux-x86": "9d74616bebf7279c876552ee5bc03bfbc5fdb439b2bc3595d4afb32cb71cbabe"
+        "linux-x86": "01547bb99817a60fa42619e430e5fad93f6fa847f33d3e735b7ec37d9222f952"
       }
     },
     "mgtv": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Mgtv弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/mgtv.so"
       },
       "hashes": {
-        "linux-x86": "9c636eec6a8623a88f5c0c0a9e2dace4e320f71875da4ef5fe80c3786395df61"
+        "linux-x86": "13543fc4d5201e0afd3bf7e5e8b8a90173a439b4cbb8d3f27a0906c5b8e658e5"
       }
     },
     "migu": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Migu弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/migu.so"
       },
       "hashes": {
-        "linux-x86": "5e077fe5627f9ff4491111d913ca78e0c123bc79dfaf29729beae57b41e48e85"
+        "linux-x86": "3cb283d3b119f562b283aea26a165f8d855173fff23f230d2f1cfa451bdb65d3"
       }
     },
     "renren": {
       "type": "scraper",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Renren弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/renren.so"
       },
       "hashes": {
-        "linux-x86": "0baf52979d5b3d4a3eeb72bb10778bcf0aa8f5518863658c5cba5bcd623018cb"
+        "linux-x86": "a3372dd47d2b15a06e221a833a7f1a16b530c8a5001ace5f2d08095c434f9d66"
       }
     },
     "sohu": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Sohu弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/sohu.so"
       },
       "hashes": {
-        "linux-x86": "675c3aecc385d21daf823eb194151bb63a5281342844fc9c52d9795291cf6bc7"
+        "linux-x86": "7b13f98881f4310489c991335b755e50843d188648421f6377d1fd330bea706f"
       }
     },
     "tencent": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Tencent弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/tencent.so"
       },
       "hashes": {
-        "linux-x86": "93cb683350650e3a863d9e84592a02aa2575de638168d71da6ba0ff8164cfb53"
+        "linux-x86": "6590cabf213768e6e9957a361eac60903029c6ef7d384932d0396ab4c1e5abf6"
       }
     },
     "xigua": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Xigua弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/xigua.so"
       },
       "hashes": {
-        "linux-x86": "3c7c03367671cb61e7e8b2b0e760100616b60ca141197555870c3d56c28c9fd2"
+        "linux-x86": "8f99a4fc274c1cc403039730eda6ce2325ad2a40430ef09d6f6c8db4386d44e7"
       }
     },
     "youku": {
       "type": "scraper",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Youku弹幕源",
       "files": {
         "linux-x86": "resources/linux-x86/youku.so"
       },
       "hashes": {
-        "linux-x86": "425c44075a5fbcf0f02daed31f0806bc5f0ce8c9f487b72ee084ce8f0e05bda5"
+        "linux-x86": "6a34e8a04564c51db76da4e90a5e248a5f8309a94502ec45ef9f42049941ee2a"
       }
     }
   },
